@@ -1,0 +1,159 @@
+.jobs-page {
+  padding: 50px 10%;
+  background-color: #f5f7fa;
+  min-height: 80vh;
+}
+
+/* Search Section */
+.search-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.search-section h2 {
+  font-size: 2rem;
+  color: #0a66c2;
+}
+
+.search-section p {
+  color: #666;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+
+.search-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-bar input {
+  width: 350px;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+}
+
+.search-bar button {
+  background-color: #0a66c2;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 16px;
+}
+
+.search-bar button:hover {
+  background-color: #084c94;
+}
+
+/* Job List */
+.jobs-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.job-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.job-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.job-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.job-header h3 {
+  font-size: 1.3rem;
+  color: #0a66c2;
+  margin-bottom: 5px;
+}
+
+.job-type {
+  background-color: #eaf3ff;
+  color: #0a66c2;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.company {
+  font-weight: bold;
+  color: #333;
+  margin-top: 5px;
+}
+
+.location {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.desc {
+  color: #555;
+  font-size: 14.5px;
+  line-height: 1.5;
+  min-height: 60px;
+}
+
+.job-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.salary {
+  font-weight: bold;
+  color: #0a66c2;
+}
+
+.apply-btn {
+  background-color: #ffd700;
+  color: #0a66c2;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.apply-btn:hover {
+  background-color: #ffce00;
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #777;
+  font-size: 16px;
+  margin-top: 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .search-bar {
+    flex-direction: column;
+  }
+
+  .search-bar input {
+    width: 100%;
+  }
+}

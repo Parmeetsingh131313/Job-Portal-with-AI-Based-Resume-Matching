@@ -1,0 +1,174 @@
+.register-page {
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-container {
+  display: flex;
+  width: 85%;
+  max-width: 1150px;
+  background-color: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 15px;
+  overflow: hidden;
+  align-items: stretch; /* ensure both sides stretch equally */
+}
+
+/* LEFT IMAGE SIDE */
+.register-left {
+  flex: 1;
+  background: url("https://images.unsplash.com/photo-1581091870627-3a9d4b3e8b9a?auto=format&fit=crop&w=900&q=80")
+    no-repeat center center/cover;
+  position: relative;
+  color: white;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(10, 102, 194, 0.75);
+}
+
+.register-text {
+  position: absolute;
+  bottom: 50px;
+  left: 40px;
+  right: 40px;
+}
+
+.register-text h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.register-text p {
+  font-size: 1rem;
+  color: #e5e5e5;
+  line-height: 1.6;
+}
+
+/* RIGHT FORM SIDE */
+.register-right {
+  flex: 1;
+  padding: 60px 50px;
+
+  /* KEY FIX: make the right column a column-flex container so
+     children stack from the top and we can control order */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start; /* important: align from top */
+  align-items: stretch;
+}
+
+.register-right h2 {
+  font-size: 2rem;
+  color: #0a66c2;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.register-right p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* make the form take full width and stay at top */
+.register-form {
+  display: block; /* normal flow */
+  width: 100%;
+  margin: 0;
+}
+
+/* keep fields stacked and spaced */
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  color: #444;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 12px 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #0a66c2;
+  outline: none;
+  box-shadow: 0 0 4px rgba(10, 102, 194, 0.2);
+}
+
+/* submit button */
+.register-btn {
+  width: 100%;
+  background-color: #0a66c2;
+  color: white;
+  border: none;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: bold;
+  margin-top: 6px;
+}
+
+.register-btn:hover {
+  background-color: #084c94;
+}
+
+.login2-text {
+  text-align: center;
+  margin-top: 16px;
+  color: #555;
+  font-size: 15px;
+  align-self: center;
+}
+
+/* link styling */
+.login2-link {
+  color: #0a66c2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login2-link:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+  .register-container {
+    flex-direction: column-reverse;
+    width: 90%;
+  }
+
+  .register-left {
+    display: none;
+  }
+
+  .register-right {
+    padding: 40px 30px;
+  }
+
+  .register-page {
+    padding: 30px 0;
+  }
+}
